@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lab6.2</title>
+  </head>
+  <body>
+    <p> Lab6.2</p>
+    <div class="grid-container" id="product-container"> 
+      <div class="item name" >  <input type="text" id="product-name" placeholder="Product Name"> </div>
+      <div class="item pric">  <input type="number" id="product-price" placeholder="Product Price"></div>
+      <div class="item butn"> <button id="add-product">Add Product</button> </div> 
+    </div>
+    <div class="grid-container" id="productItems">
+       <ul id="cart"></ul>
+    </div>
+    <div>
+       <h3>Total: $<span id="total-price">0</span></h3>
+    </div>
+    <!-- <div id="app"></div> -->
+    <script type="module" src="/src/main.ts"></script>
+    <!-- <script type="module" src="/src/apiSimulator.ts"></script> -->
+    
+  </body>
+</html>
